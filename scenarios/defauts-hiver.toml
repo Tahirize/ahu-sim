@@ -1,0 +1,42 @@
+# Trois semaines de janvier : une semaine de référence, puis six défauts, dont deux qui se recouvrent.
+# Three January weeks: one baseline week, then six faults, two of them overlapping.
+[simulation]
+start = 2026-01-05T00:00:00
+days = 21
+step_s = 300
+seed = 42
+
+[[fault]]
+id = "oa_damper_stuck"
+start = 2026-01-12T00:00:00
+end = 2026-01-14T00:00:00
+position = 1.0
+
+[[fault]]
+id = "heating_valve_leak"
+start = 2026-01-14T00:00:00
+end = 2026-01-16T00:00:00
+leak = 0.3
+
+[[fault]]
+id = "schedule_override"
+start = 2026-01-16T00:00:00
+end = 2026-01-20T00:00:00
+
+[[fault]]
+id = "sat_sensor_bias"
+start = 2026-01-20T00:00:00
+end = 2026-01-22T00:00:00
+bias_k = 3.0
+
+[[fault]]
+id = "zone_sensor_drift"
+start = 2026-01-22T00:00:00
+end = 2026-01-24T00:00:00
+zone = 2
+rate_k_per_day = 1.0
+
+[[fault]]
+id = "fan_failure"
+start = 2026-01-23T08:00:00
+end = 2026-01-23T18:00:00

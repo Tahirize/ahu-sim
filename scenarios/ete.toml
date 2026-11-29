@@ -1,0 +1,13 @@
+# Une semaine de juillet : refroidissement et économiseur. Le jeudi, la vanne froide reste fermée.
+# A July week: cooling and economiser. On Thursday the cooling valve stays closed.
+[simulation]
+start = 2026-07-06T00:00:00
+days = 7
+step_s = 300
+seed = 7
+
+[[fault]]
+id = "cooling_valve_stuck"
+start = 2026-07-09T00:00:00
+end = 2026-07-10T00:00:00
+position = 0.0

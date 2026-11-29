@@ -1,0 +1,7 @@
+# Une semaine de janvier sans défaut : la référence.
+# A January week without faults: the baseline.
+[simulation]
+start = 2026-01-05T00:00:00
+days = 7
+step_s = 300
+seed = 1
